@@ -1,0 +1,20 @@
+[package]
+name = "nice-ekit"
+version = "0.1.0"
+edition = "2021"
+authors = ["rodri"]
+description = "Fast, low-latency Roland TD-11 e-kit MIDI drum sampler with click-free cymbal choking and SFZ multi-velocity support"
+
+[lib]
+crate-type = ["cdylib", "lib"]
+
+[dependencies]
+nice-plug = "0.4"
+hound = "3.5"
+serde = { version = "1.0", features = ["derive"] }
+toml = "0.8"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+strip = "symbols"

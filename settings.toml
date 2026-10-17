@@ -1,0 +1,70 @@
+# nice-ekit configuration file
+# Default profile: Roland TD-11 Drum Brain
+
+[engine]
+voice_limit = 64
+default_choke_fade_ms = 12.0
+sfz_path = "kits/default.sfz"
+
+# --- PAD MAPPINGS & CHOKE GROUPS ---
+
+[pads.snare]
+head_note = 38
+rim_note = 40
+cross_stick_note = 37
+velocity_curve = "logarithmic" # "linear", "logarithmic", "exponential"
+
+[pads.kick]
+head_note = 36
+velocity_curve = "linear"
+
+[pads.tom1]
+head_note = 48
+rim_note = 50
+
+[pads.tom2]
+head_note = 45
+rim_note = 47
+
+[pads.tom3]
+head_note = 43
+rim_note = 58
+
+[pads.crash1]
+bow_note = 49
+edge_note = 55
+choke_group = 2
+choke_fade_ms = 12.0
+listen_poly_aftertouch = true
+listen_channel_aftertouch = true
+
+[pads.ride]
+bow_note = 51
+edge_note = 59
+bell_note = 53
+choke_group = 3
+choke_fade_ms = 15.0
+listen_poly_aftertouch = true
+listen_channel_aftertouch = true
+
+[pads.crash2_aux]
+bow_note = 57
+edge_note = 52
+choke_group = 4
+choke_fade_ms = 12.0
+listen_poly_aftertouch = true
+listen_channel_aftertouch = true
+
+[pads.hihat]
+pedal_cc = 4
+bow_open_note = 46
+bow_closed_note = 42
+edge_open_note = 26
+edge_closed_note = 22
+foot_chick_note = 44
+choke_group = 1
+choke_fade_ms = 10.0
+# CC4 thresholds (0.0 = full open, 1.0 = tightly pressed)
+quarter_open_threshold = 0.30
+half_open_threshold = 0.60
+closed_threshold = 0.85

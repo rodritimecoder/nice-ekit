@@ -1,0 +1,32 @@
+// nice-ekit default test kit definition
+// Roland TD-11 MIDI Map & Choke Groups
+
+<global>
+ampeg_release=0.15
+
+// --- KICK ---
+<region> sample=test_kit/kick.wav key=36 lovel=1 hivel=127
+
+// --- SNARE ---
+<region> sample=test_kit/snare_head.wav key=38 lovel=1 hivel=127
+<region> sample=test_kit/snare_rim.wav key=40 lovel=1 hivel=127
+<region> sample=test_kit/snare_rim.wav key=37 lovel=1 hivel=127
+
+// --- HI-HAT (Group 1, choked by pedal / closed / foot chick) ---
+<group> group=1
+<region> sample=test_kit/hh_closed.wav key=42 lovel=1 hivel=127
+<region> sample=test_kit/hh_closed.wav key=22 lovel=1 hivel=127
+<region> sample=test_kit/hh_closed.wav key=44 lovel=1 hivel=127 off_by=1
+<region> sample=test_kit/hh_open.wav key=46 lovel=1 hivel=127 off_by=1
+<region> sample=test_kit/hh_open.wav key=26 lovel=1 hivel=127 off_by=1
+
+// --- CRASH 1 (Group 2, choked by poly aftertouch on 49/55) ---
+<group> group=2 ampeg_release=2.0
+<region> sample=test_kit/crash1.wav key=49 lovel=1 hivel=127
+<region> sample=test_kit/crash1.wav key=55 lovel=1 hivel=127
+
+// --- RIDE (Group 3, choked by poly aftertouch on 51/53/59) ---
+<group> group=3 ampeg_release=1.8
+<region> sample=test_kit/ride_bow.wav key=51 lovel=1 hivel=127
+<region> sample=test_kit/ride_bell.wav key=53 lovel=1 hivel=127
+<region> sample=test_kit/ride_bow.wav key=59 lovel=1 hivel=127
